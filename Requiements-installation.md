@@ -73,8 +73,8 @@ sudo dnf install python3 python3-pip -y
    ```bash 
    pip3 install pygame
    ```
-  or
-  ```bash
-  py main.py
-  ```
+   or
+   ```bash
+   py main.py
+   ```
    depending on what you have installed.
