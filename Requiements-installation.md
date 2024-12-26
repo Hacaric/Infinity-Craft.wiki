@@ -1,5 +1,5 @@
 
-# Installation
+# Requiements installation
 ## Requirements
 1. Python 3.10 or newer
 2. Pygame library 
@@ -73,4 +73,8 @@ sudo dnf install python3 python3-pip -y
    ```bash 
    pip3 install pygame
    ```
+  or
+  ```bash
+  py main.py
+  ```
    depending on what you have installed.
