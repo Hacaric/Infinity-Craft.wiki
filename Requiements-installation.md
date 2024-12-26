@@ -32,6 +32,7 @@
    ```bash
    python -m ensurepip --upgrade
    ```
+   if it doesnt work, try ```py -m ensurepip --upgrade```
 
 ### **macOS**
 #### Basic Installation Steps
@@ -72,9 +73,5 @@ sudo dnf install python3 python3-pip -y
    or 
    ```bash 
    pip3 install pygame
-   ```
-   or
-   ```bash
-   py main.py
    ```
    depending on what you have installed.
