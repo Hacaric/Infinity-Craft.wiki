@@ -1,7 +1,7 @@
 # Game download and run
 ## Constent
-* [Download guide](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/_new#download-guide)
-* [How to run](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/_new#how-to-run)
+* [Download guide](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Download-&-Run#download-guide)
+* [How to run](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Download-&-Run#how-to-run)
 ***
 ## Download guide
 * **Method 1 - download from website:**
