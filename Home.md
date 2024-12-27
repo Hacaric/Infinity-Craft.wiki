@@ -4,4 +4,4 @@
 * [Requiements installation](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Requiements-installation)
 * [Game download](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Download-&-Run)
 ---
-**Want to help with project? - Contant me on github**
+**Want to help with project?** - Create an issue report saying: I want to help
