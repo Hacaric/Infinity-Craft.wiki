@@ -1,5 +1,5 @@
 
-## Requirements
+## Requirements list
 1. Python 3.10 or newer
 2. Pygame library 
 
