@@ -1,5 +1,4 @@
 
-# Requiements installation
 ## Requirements
 1. Python 3.10 or newer
 2. Pygame library 
