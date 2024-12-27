@@ -1,7 +1,7 @@
 
 ## Requirements list
-1. Python 3.10 or newer
-2. Pygame library 
+1. [Python 3.10 or newer](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Requiements-installation#installing-python-and-pip)
+2. [Pygame library](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Requiements-installation#installing-pygame)
 
 ---
 
