@@ -12,11 +12,11 @@
 6. When launcher is opened, click `Run game` button.
 ## How to run
 ### Using launcher
-1. To run game run `launcher.py`. You can find it in `your-installation-directory/Minecraft_2D/launcher/lancher.py` (Mo
+1. To run game run `launcher.py`. You can find it in `your-installation-directory/Minecraft_2D/launcher/lancher.py`
 2. Click `Run game`.
 ### Manually
 1. Download [game](https://hacaric.github.io/Minecraft-2D-Clone/) or install game using [installer](https://hacaric.github.io/Minecraft-2D-Clone/).
-2. Run `main.py` with python. (`main.py` is located here: `your-installation-directory/Minecraft_2D/game/main.py`)
+2. Run `main.py` with python. (`main.py` is located here: `your-download-directory/Minecraft_2D/game/main.py`)
 ```bash
 cd your-installation-directory
 python ./Minecraft_2D/game/main.py
