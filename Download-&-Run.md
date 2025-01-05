@@ -4,26 +4,20 @@
 * [How to run](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Download-&-Run#how-to-run)
 ***
 ## Download guide
-* **Method 1 - download from website:**
-1. Open page [https://hacaric.github.io/Minecraft-2D-Clone/](https://hacaric.github.io/Minecraft-2D-Clone/)
-2. Choose your download (I recomend downloading only game folder)  *Note: If you choose to donwload only game folder, you will be redirected to tursted website [https://download-directory.github.io/](https://download-directory.github.io/)*
-* **Method 2 - manual download:**
-1. Open [releases website](https://github.com/Hacaric/Minecraft-2D-Clone/releases)
-2. Choose release and download it
-***
+1. Open web page [https://hacaric.github.io/Minecraft-2D-Clone/](https://hacaric.github.io/Minecraft-2D-Clone/)
+2. Download installer and run it with python.
+3. Choose folder for installation and wait for popup saying: `Minecraft2D was installed! Open launcher and close installer?`
+4. Click `Yes`.
+5. Choose directory, where you have installed the game.
+6. When launcher is opened, click `Run game` button.
 ## How to run
-1. Unzip your download
-2. Open terminal and navigate to game folder inside your download
-3. Run ```main.py```
-  ```bash
-  python main.py
-  ```
-or
-  ```bash
-  python3 main.py
-  ```
-or
-  ```bash
-  py main.py
-  ```
-depending on operating system.
+### Using launcher
+1. To run game run `launcher.py`. You can find it in `your-download-directory/Minecraft_2D/launcher/lancher.py` (Mo
+2. Click `Run game`.
+### Manually
+1. Download [game](https://hacaric.github.io/Minecraft-2D-Clone/) or install game using [installer](https://hacaric.github.io/Minecraft-2D-Clone/).
+2. Run `main.py` with python. (`main.py` is located here: `your-installation-directory/Minecraft_2D/game/main.py`)
+```bash
+cd your-installation-directory
+python ./Minecraft_2D/game/main.py
+```
