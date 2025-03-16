@@ -1,5 +1,6 @@
-### This is for indev version
+### This is for indev version in my private repo
 ## Server protocol
+*Notice: I am creating my own server using socket lib*
 1. Client sends TCP connection request to server - [nickname, authentification code (auth)]
 2. Server checks if username is not connected (it may check if player is owner in future)
 3. Server creates ClientComunicator object (address, nickname, auth) and waits for for UDP connection
