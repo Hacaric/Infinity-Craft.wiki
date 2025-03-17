@@ -1,34 +1,43 @@
-## Socket Connection Protocol Documentation
+#### In-Development Version (Private Repository)
 
-### Server Protocol Overview
-*Note: This documentation covers the in-development version in my private repository*
+### Server Protocol
 
-#### Connection Establishment
+**Note:** This protocol is for my custom server using the `socket` library.
 
-1. **TCP Connection Phase**
-   - Client sends TCP connection request to server containing [nickname, authentication code (auth)]
-   - Server verifies the nickname is not already connected (with potential future verification of ownership rights)
-   - Server creates a ClientCommunicator object (address, nickname, auth) and awaits UDP connection
-   - *Note: The ClientCommunicator object remains inactive until UDP connection is established*
+1. The client sends a TCP connection request to the server containing:
+   - **Nickname**
+   - **Authentication code (auth)**
 
-2. **UDP Connection Phase**
-   - Client sends UDP connection request to server containing [nickname, auth]
-   - Server validates nickname has correct authentication code
-   - Server adds the UDP address to the associated ClientCommunicator
-   - ClientCommunicator becomes active and begins:
-     - Processing TCP messages
-     - Receiving UDP messages (caught centrally and routed to the appropriate ClientCommunicator by UDP address)
+2. The server verifies that the username is not already connected. *(In the future, it may also check if the player is the owner.)*
 
-#### Game Communication Cycles
+3. The server creates a `ClientCommunicator` object with the following attributes:
+   - **Address**
+   - **Nickname**
+   - **Auth**  
+   The server then waits for a UDP connection. *(At this stage, the `ClientCommunicator` object remains inactive until the UDP connection is established.)*
 
-##### TCP Game Cycle
-- Client requests world data as needed
-  - Server responds with data relevant to current player position
-- Server sends block updates
-- Server periodically sends entity positions via TCP to ensure delivery
-- Server transmits entity properties (player held items, new entities, removed entities)
+4. The client sends a UDP connection request to the server containing:
+   - **Nickname**
+   - **Auth**
 
-##### UDP Game Cycle
-- Client sends input commands
-- Server transmits player movement data
-- Server broadcasts entity movement information
+5. The server verifies that the nickname and auth are correct, then adds the client’s UDP address to the corresponding `ClientCommunicator` object. *(At this point, the `ClientCommunicator` becomes active and starts receiving TCP messages. UDP messages are handled centrally and forwarded to the appropriate `ClientCommunicator` based on the message’s UDP address.)*
+
+### Game Cycle
+
+#### **TCP Communication:**
+- The client requests world data when needed.
+  - → The server responds with data relevant to the player’s current position.
+- The server sends block updates.
+- Occasionally, the server sends entity positions via TCP to ensure reliable delivery.
+- The server transmits entity properties, including:
+  - Player’s held item
+  - Newly spawned entities
+  - Removed entities
+
+#### **UDP Communication:**
+- The client sends player input.
+- The server sends player movement updates.
+- The server sends entity movement updates.
+
+
+*This text has been refined using AI assistance to improve grammar and structure.*  
