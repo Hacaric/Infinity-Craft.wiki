@@ -12,15 +12,17 @@
 2. The server verifies that the username is not already connected. *(In the future, it may also check if the player is the owner of nickname.)*
 
 3. The server creates a `ClientCommunicator` object with the following attributes:
-   - **Address**
+   - **IP Address**
    - **Nickname**
+   - **TCP port**
+   - **UDP port**
    - **Auth**  
    The server then waits for a UDP connection. *(At this stage, the `ClientCommunicator` object remains inactive until the UDP connection is established.)*
 
 4. The client sends a UDP connection request to the server containing:
    - **Nickname**
 
-5. The server verifies that the nickname and port are correct, then adds the client’s UDP address to the corresponding `ClientCommunicator` object. *(At this point, the `ClientCommunicator` becomes active and starts receiving TCP messages. UDP messages are handled centrally and forwarded to the appropriate `ClientCommunicator` based on the message’s UDP address.)*
+5. The server verifies that the nickname and port are correct, then the `ClientCommunicator` becomes active and starts receiving TCP messages. UDP messages are handled centrally and forwarded to the appropriate `ClientCommunicator` based on the message’s UDP address.
 
 ### Game Cycle
 
