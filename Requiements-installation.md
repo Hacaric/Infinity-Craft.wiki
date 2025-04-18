@@ -14,9 +14,9 @@
 *If Python is installed, you will see something like:* `Python 3.13.0`. *If the second number is 10 or greater, you're good to go. Otherwise, you'll need to install a newer version of Python.*
 
 ### Operating Systems
-* [Windows](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Installation#windows-10-or-11)
-* [macOS](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Installation#macos)
-* [Linux](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Installation#linux)
+* [Windows](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Requiements-installation#windows-10-or-11)
+* [macOS](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Requiements-installation#macos)
+* [Linux](https://github.com/Hacaric/Minecraft-2D-Clone/wiki/Requiements-installation#linux)
 
 ### **Windows 10 or 11**
 #### Install Python
