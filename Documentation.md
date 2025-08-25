@@ -16,7 +16,7 @@
 - Changing background (`changeBackground()`)
 - Resizing (`resize()`) - only when background is not passed by reference
 
-#### `MenuCollection`, `Trees`, `TreeNode`
+#### `class MenuCollection`, `class Trees`, `class TreeNode`
 They are assembled into instance of `MenuCollection`, which stores menus in `Trees` for easier access.
 `Trees` structure stores all `Menu`s in `TreeNode`s, so it can arrange it in formation where every `TreeNode` knows his parent and childs and they form tree-like structure. There can be multiple trees in `Trees` object. 
 
