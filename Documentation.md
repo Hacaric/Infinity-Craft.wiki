@@ -10,14 +10,14 @@
 - What happens GUI elements when activated (called `gui_actions`)
 - What happens when Escape key is pressed - default: open parent menu (called `esc_action`)
 
-**They are used by calling `render()` and `tick()` functions when the menu is active.**
-**They also support:**
+They are used by calling `render()` and `tick()` functions when the menu is active.
+They also support:
 - Passing background by reference (when creating instance pass `background_by_reference=True`)
 - Changing background (`changeBackground()`)
 - Resizing (`resize()`) - only when background is not passed by reference
 
 #### `class MenuCollection`, `class Trees`, `class TreeNode`
-They are assembled into instance of `MenuCollection`, which stores menus in `Trees` for easier access.
+Menus are assembled into instance of `MenuCollection`, which stores menus in `Trees` for easier access.
 `Trees` structure stores all `Menu`s in `TreeNode`s, so it can arrange it in formation where every `TreeNode` knows his parent and childs and they form tree-like structure. There can be multiple trees in `Trees` object. 
 
 Image for ilustration:
