@@ -18,8 +18,8 @@
 2. Click `Run game`.
 ### Manually
 1. Download [game](https://hacaric.github.io/Minecraft-2D-Clone/) or install game using [installer](https://hacaric.github.io/Minecraft-2D-Clone/).
-2. Run `main.py` with python. (`main.py` is located here: `your-download-directory/Minecraft_2D/game/main.py`)
+2. Run `client.py` with python. (`client.py` is located here: `your-download-directory/Minecraft_2D/game/client.py`)
 ```bash
 cd your-installation-directory
-python ./Minecraft_2D/game/main.py
+python ./Minecraft_2D/game/client.py
 ```
