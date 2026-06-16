@@ -1,4 +1,5 @@
-#### In-Development Version (Private Repository)
+
+#### Some of content may be in in-development version in private repository (marked `indev`)
 
 
 ## Menu structure
@@ -67,7 +68,7 @@ Image for ilustration:
 
 5. The server verifies that the nickname and port are correct, then the `ClientCommunicator` becomes active and starts receiving TCP messages. UDP messages are handled centrally and forwarded to the appropriate `ClientCommunicator` based on the message’s UDP address.
 
-### Game Cycle
+### Multiplayer Game Cycle
 
 #### **TCP Communication:**
 - The client requests world data when needed.
@@ -85,4 +86,4 @@ Image for ilustration:
 - The server sends entity movement updates.
 
 
-*This text has been refined using AI assistance to improve grammar and structure.*  
+*Grammar refined by llm.*
